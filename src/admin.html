@@ -1,0 +1,36 @@
+<div class="admin">
+  <span class="eyebrow">RUANG TULIS</span><h1>Dashboard admin</h1>
+  <p id="message" class="notice" role="status"></p>
+  <section id="login-panel" class="panel">
+    <h2>Masuk</h2>
+    <form id="login-form" class="fields">
+      <label>Email<input id="email" type="email" required autocomplete="username"></label>
+      <label>Password<input id="password" type="password" required autocomplete="current-password"></label>
+      <div class="full"><button>Masuk</button></div>
+    </form>
+  </section>
+  <div id="workspace" hidden>
+    <div class="actions"><button id="logout" class="secondary">Keluar</button></div>
+    <section class="panel"><h2>Statistik</h2><p id="stats">Memuat statistik…</p></section>
+    <section class="panel"><div class="entry"><h2>Artikel</h2><button id="new">Artikel baru</button></div><div id="entries"></div></section>
+    <section class="panel" id="editor" hidden>
+      <h2 id="editor-title">Artikel baru</h2>
+      <form id="article-form" class="fields">
+        <label class="full">Judul<input id="title" required maxlength="180"></label>
+        <label>Slug URL<input id="slug" required pattern="[a-z0-9]+(-[a-z0-9]+)*"></label>
+        <label>Kategori<input id="category" required maxlength="80"></label>
+        <label class="full">Deskripsi SEO<textarea id="excerpt" required maxlength="160" rows="2"></textarea></label>
+        <label class="full">URL gambar<input id="image" type="text" placeholder="https://…"></label>
+        <label class="full">Unggah gambar<input id="upload" type="file" accept="image/jpeg,image/png,image/webp"></label>
+        <label class="full">Isi artikel (Markdown sederhana)<textarea id="body" required rows="12" placeholder="## Subjudul"></textarea></label>
+        <div class="full"><button type="button" id="preview" class="secondary">Pratinjau</button><div id="preview-body" class="prose" hidden></div></div>
+        <label>URL affiliate<input id="affiliate" type="url" placeholder="https://…"></label>
+        <label>URL embed video<input id="video" type="url" placeholder="https://muse.ai/…"></label>
+        <label>Status<select id="status"><option value="draft">Draft</option><option value="published">Terbit</option></select></label>
+        <label><input id="featured" type="checkbox"> Artikel pilihan</label>
+        <div class="full actions"><button>Simpan</button><button id="cancel" type="button" class="secondary">Batal</button></div>
+      </form>
+    </section>
+    <p>Setelah menyimpan artikel, jalankan build hosting agar halaman publik diperbarui.</p>
+  </div>
+</div>
