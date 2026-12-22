@@ -1,0 +1,12 @@
+{
+  "name": "personal-blog",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "dev": "node src/serve.mjs",
+    "setup": "node src/setup.mjs",
+    "test": "node --test src/*.test.mjs"
+  },
+  "engines": { "node": ">=20.12" }
+}
